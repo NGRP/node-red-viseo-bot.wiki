@@ -1,7 +1,7 @@
 ***
 
-* [[Available channels|Interface-and-nodes#Available-channels]]
-* [[Available packages|Interface-and-nodes#available-packages]]
+* [[Available channels|Packages#Available-channels]]
+* [[Available packages|Packages#available-packages]]
 
 ***
 
