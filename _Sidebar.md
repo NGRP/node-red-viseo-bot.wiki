@@ -1,9 +1,9 @@
-## [[Overview | Home ]]
+## 🔎 [[Overview | Home ]]
 - [[IT Architecture | Architecture]]
 - [[Available packages | Packages]]
 - [[Nodes list | Nodes]]
 
-## [[Getting Started  | Getting-started]]
+## 🤘 [[Getting Started  | Getting-started]]
 - [[Linux OS | Linux-installation]]
 - [[Windows OS | Windows-installation]]
 - [[Docker | Docker-installation]]
@@ -20,4 +20,4 @@
 -  [[NLP | ]]
 -  [[Privacy & GDPR | ]]
 
-## [[FAQ | FAQ]]
+## ❔ [[FAQ | FAQ]]
