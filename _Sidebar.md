@@ -3,6 +3,7 @@
 - [[Usages | ]]
 - [[Architecture | ]]
 - [[Packages | Packages]]
+- [[Nodes | Nodes]]
 
 ## [[Getting Started  | Getting-started]]
 - [[Linux OS | ]]
