@@ -9,9 +9,21 @@ The **VISEO Bot Maker** is related to 2 other repositories that you will need to
 - The [`node-red-viseo-bot`](https://github.com/NGRP/node-red-viseo-bot) repo is the framework.
 - The [`viseo-bot-template`](https://github.com/NGRP/viseo-bot-template) repo is a template for a project.
 
-You will find in this Wiki:
+## Summary
+
 - [Getting Started](https://github.com/NGRP/node-red-contrib-viseo/wiki/Getting-started): all the installation guidelines
 - [Advanced Usages](https://github.com/NGRP/node-red-contrib-viseo/wiki/Advanced-Usages): advices about managing several projects on servers
 - [Building Bots](https://github.com/NGRP/node-red-contrib-viseo/wiki/Building-Bots): how to use nodes on Node-RED UI
 - [Cookbook](https://github.com/NGRP/node-red-contrib-viseo/wiki/Cookbook): some notes about bots and best practices
 - [FAQ](https://github.com/NGRP/node-red-contrib-viseo/wiki/FAQ): frequently ask questions
+
+
+***
+
+## Packages
+
+You can find a non-exhaustive list of the available nodes [[here|Packages]] (manual update).
+
+| Name | Version | Last update | Description |
+| :--- | :------ | :---------- | :---------- |
+| [node-red-contrib-viseo-amazon](https://flows.nodered.org/node/node-red-contrib-viseo-amazon) | test |
