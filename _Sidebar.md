@@ -1,8 +1,8 @@
 ## [[Overview | Home ]]
 - [[Uses | Uses]]
-- [[Architecture | Architecture]]
-- [[Packages | Packages]]
-- [[Nodes | Nodes]]
+- [[IT Architecture | Architecture]]
+- [[Available packages | Packages]]
+- [[Nodes list | Nodes]]
 
 ## [[Getting Started  | Getting-started]]
 - [[Linux OS | ]]
