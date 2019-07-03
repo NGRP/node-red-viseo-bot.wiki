@@ -1,8 +1,8 @@
 ***
 * [[Vocal Assistant and AI| Privacy-and-GDPR#Vocal-Assistant-and-AI]]
 * [[Server| Privacy-and-GDPR#Server]]
-* [[User Data| User-Data#Server]]
-* [[REST APIs| REST-APIs#Server]]
+* [[User Data| Privacy-and-GDPR#User-Data]]
+* [[REST APIs| Privacy-and-GDPR#REST-APIs]]
 ***
 
 The European Regulation for the Protection of Personal Data (**GDPR**) was adopted on April 27, 2016 after 4 years of involved negotiations. Being a directly applicable regulation in each of the Member States (that is, not requiring a national law to implement), it should enable the harmonization of the statutes having to do with the protection of personal data within the European Union and bring the principles of protection into line with the realities of the digital era. It will go into effect on May 25, 2018.
