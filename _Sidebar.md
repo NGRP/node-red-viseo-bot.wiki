@@ -1,6 +1,6 @@
 ## [[Overview | Home ]]
 - [[Home | Home ]]
-- [[Usages | ]]
+- [[Uses | ]]
 - [[Architecture | ]]
 - [[Packages | Packages]]
 - [[Nodes | Nodes]]
