@@ -15,8 +15,8 @@
 -  [[MongoDB  | MongoDB]]
 
 ## ✏️ UX cookbook
--  [[Building bots| ]]
--  Channels
+-  [[Channels| Channels]]
+-  Building bots
 -  NLP
 -  [[Privacy & GDPR | Privacy-and-GDPR]]
 
