@@ -9,10 +9,10 @@
 - Docker
 
 ## 🔧 Technical cookbook
--  [[Custom nodes| ]]
--  [[SSL & NGINX  | ]]
--  [[Monitoring | ]]
--  [[MongoDB  | ]]
+-  [[Custom nodes | Custom-nodes]]
+-  [[SSL & NGINX  | SSL-and-Nginx]]
+-  [[Monitoring | Monitoring]]
+-  [[MongoDB  | MongoDB]]
 
 ## ✏️ UX cookbook
 -  [[Building bots| ]]
