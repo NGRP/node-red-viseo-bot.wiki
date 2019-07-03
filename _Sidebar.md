@@ -1,6 +1,6 @@
 ## [[Overview | Home ]]
-- [[Uses | ]]
-- [[Architecture | ]]
+- [[Uses | Uses]]
+- [[Architecture | Architecture]]
 - [[Packages | Packages]]
 - [[Nodes | Nodes]]
 
@@ -21,7 +21,6 @@
 
 ## [[Cookbook | ]]
 -  [[Building bots| ]]
--  [[IT Architecture | ]]
 -  [[Privacy & GDPR | ]]
 -  [[Developers | ]]
 
