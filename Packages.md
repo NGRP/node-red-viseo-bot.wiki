@@ -1,4 +1,7 @@
-You can find a non-exhaustive list of the available nodes [[here|Packages]] (manual update).
+🔹 This page is automatically generated. <br>
+You can find a non-exhaustive list of the available nodes [[here|Packages]] (manual update 🔺).
+
+***
 
 | Name | Version | Last update | Description |
 |  :---- | :---- | :---- | :---- |
