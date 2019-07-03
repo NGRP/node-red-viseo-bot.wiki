@@ -1,15 +1,18 @@
 ***
 
-
+* [Install Nginx](SSL-and-Nginx#Install-Nginx)
+* [Install Certbot](SSL-and-Nginx#Install-Certbot)
+* [Configure Nginx](SSL-and-Nginx#Configure-Nginx)
+* [Issues](SSL-and-Nginx#Issues)
 
 ***
 
 Both the Node-RED editor and your bot endpoint should be accessible via HTTPS only. SSL certification of your service is now basic requirement.
 
-You can hand this responsability down to [Node-RED configuration](https://nodered.org/docs/configuration). But we recommend to use NGinx to
-- manage HTTPs and WSs connections
-- serve static files
-- regenerate SSL certificates
+You can hand this responsability down to [Node-RED configuration](https://nodered.org/docs/configuration). But we recommend to use NGinx to:
+* manage HTTPs and WSs connections
+* serve static files
+* regenerate SSL certificates
 
 # Install Nginx
 
