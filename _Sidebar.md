@@ -6,7 +6,7 @@
 ## 🤘 [[Getting Started  | Getting-started]]
 - [[Linux OS | Linux-installation]]
 - [[Windows OS | Windows-installation]]
-- [[Docker | Docker-installation]]
+- Docker
 
 ## 🔧 Technical cookbook
 -  [[Custom nodes| ]]
