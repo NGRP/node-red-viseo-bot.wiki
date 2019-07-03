@@ -1,5 +1,4 @@
 ## [[Overview | Home ]]
-- [[Home | Home ]]
 - [[Uses | ]]
 - [[Architecture | ]]
 - [[Packages | Packages]]
