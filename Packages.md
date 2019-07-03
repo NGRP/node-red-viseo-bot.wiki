@@ -1,5 +1,5 @@
 🔹 This page is automatically generated. <br>
-You can find a non-exhaustive list of the available nodes [[here|Packages]] (manual update 🔺).
+You can find a potentially non-exhaustive list of the available nodes [[here|Packages]].
 
 ***
 
