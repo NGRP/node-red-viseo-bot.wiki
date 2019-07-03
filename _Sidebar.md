@@ -4,7 +4,7 @@
 - [[Nodes list | Nodes]]
 
 ## [[Getting Started  | Getting-started]]
-- [[Linux OS | Linux -installation]]
+- [[Linux OS | Linux-installation]]
 - [[Windows OS | Windows-installation]]
 - [[Docker | Docker-installation]]
 
