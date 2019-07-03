@@ -1,5 +1,4 @@
 ## [[Overview | Home ]]
-- [[Uses | Uses]]
 - [[IT Architecture | Architecture]]
 - [[Available packages | Packages]]
 - [[Nodes list | Nodes]]
