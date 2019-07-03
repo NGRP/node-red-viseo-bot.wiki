@@ -9,15 +9,15 @@
 - Docker
 
 ## 🔧 Technical cookbook
--  [[Custom nodes | Custom-nodes]]
+-  Custom nodes
 -  [[SSL & NGINX  | SSL-and-Nginx]]
 -  [[Monitoring | Monitoring]]
 -  [[MongoDB  | MongoDB]]
 
 ## ✏️ UX cookbook
 -  [[Building bots| ]]
--  [[Channels | ]]
--  [[NLP | ]]
--  [[Privacy & GDPR | ]]
+-  Channels
+-  NLP
+-  [[Privacy & GDPR | Privacy-and-GDPR]]
 
 ## ❔ [[FAQ | FAQ]]
