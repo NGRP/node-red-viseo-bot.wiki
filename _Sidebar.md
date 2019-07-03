@@ -9,7 +9,7 @@
 - Docker
 
 ## 🔧 Technical cookbook
--  Custom nodes
+-  [[Custom nodes | Custom-nodes]
 -  [[SSL & NGINX  | SSL-and-Nginx]]
 -  [[Monitoring | Monitoring]]
 -  [[MongoDB  | MongoDB]]
