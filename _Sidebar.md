@@ -8,13 +8,12 @@
 - [[Windows OS | Windows-installation]]
 - [[Docker | Docker-installation]]
 
-## Developers help
+## 🔧 Technical cookbook
 -  [[SSL & NGINX  | ]]
 -  [[Monitoring | ]]
 -  [[MongoDB  | ]]
 
-## Advanced uses
-### devlopers
+## ✏️ Functionnal cookbook
 -  [[Channels | ]]
 -  [[NLP | ]]
 -  [[Flows ]]
