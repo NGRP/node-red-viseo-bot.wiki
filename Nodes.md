@@ -1,9 +1,13 @@
+🔺 This page is manually updated. <br>
+You can find an exhaustive list of the available packages [[here|Packages]].
+
 ***
 
 * [[Available channels|Nodes#Available-channels]]
 * [[Available packages|Nodes#available-packages]]
 
 ***
+
 
 # Available channels
 
