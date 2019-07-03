@@ -9,6 +9,8 @@ The **VISEO Bot Maker** is related to 2 other repositories that you will need to
 - The [`node-red-viseo-bot`](https://github.com/NGRP/node-red-viseo-bot) repo is the framework.
 - The [`viseo-bot-template`](https://github.com/NGRP/viseo-bot-template) repo is a template for a project.
 
+***
+
 You will find in this wiki:
 
 - [Getting Started](https://github.com/NGRP/node-red-contrib-viseo/wiki/Getting-started): all the installation guidelines
