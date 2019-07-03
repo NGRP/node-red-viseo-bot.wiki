@@ -9,18 +9,15 @@
 - [[Docker | Docker-installation]]
 
 ## 🔧 Technical cookbook
+-  [[Custom nodes| ]]
 -  [[SSL & NGINX  | ]]
 -  [[Monitoring | ]]
 -  [[MongoDB  | ]]
 
 ## ✏️ UX cookbook
+-  [[Building bots| ]]
 -  [[Channels | ]]
 -  [[NLP | ]]
--  [[Flows ]]
-
-## [[Cookbook | ]]
--  [[Building bots| ]]
 -  [[Privacy & GDPR | ]]
--  [[Developers | ]]
 
 ## [[FAQ | FAQ]]
