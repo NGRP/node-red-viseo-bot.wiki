@@ -27,6 +27,7 @@ You will find in this wiki:
 You can find a non-exhaustive list of the available nodes [[here|Packages]] (manual update).
 
 
+
 | Name | Version | Last update | Description |
 |  :---- | :---- | :---- | :---- |
 | [node-red-contrib-viseo-amazon](https://flows.nodered.org/node/node-red-contrib-viseo-amazon) | 0.2.0-alpha.1 | 2019-06-28 | [channel] Amazon Alexa channel node |
@@ -80,4 +81,3 @@ You can find a non-exhaustive list of the available nodes [[here|Packages]] (man
 | [node-red-contrib-viseo-trello](https://flows.nodered.org/node/node-red-contrib-viseo-trello) | ~0.3 | 2019-06-28 | Trello list Card and Webhooks nodes |
 | [node-red-contrib-viseo-wechat](https://flows.nodered.org/node/node-red-contrib-viseo-wechat) | 0.3.0-alpha.1 | 2019-06-28 | [channel] WeChat channel node |
 | [node-red-contrib-viseo-zendesk](https://flows.nodered.org/node/node-red-contrib-viseo-zendesk) | 0.1.0-alpha.1 | 2019-06-28 | [channel] ZenDesk channel nodes |
-
