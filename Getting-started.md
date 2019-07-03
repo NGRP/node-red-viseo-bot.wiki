@@ -1,11 +1,11 @@
 ***
 
-* [[Target OS | Getting-started#Target-OS]]
+* [[Target OS | Getting-started#Target-the-right-OS]]
 * [[Requierements | Getting-started#Requierements ]]
 
 ***
 
-# Target OS
+# Target the right OS
 
 
 # Requierements 
