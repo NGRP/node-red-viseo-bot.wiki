@@ -8,12 +8,13 @@
 - [[Windows OS | Windows-installation]]
 - [[Docker | Docker-installation]]
 
-## [[Advanced usages | ]]
+## Developers help
 -  [[SSL & NGINX  | ]]
 -  [[Monitoring | ]]
 -  [[MongoDB  | ]]
 
-## [[Building bots| Building-bots]]
+## Advanced uses
+### devlopers
 -  [[Channels | ]]
 -  [[NLP | ]]
 -  [[Flows ]]
