@@ -28,6 +28,7 @@ You can find a non-exhaustive list of the available nodes [[here|Packages]] (man
 
 
 
+
 | Name | Version | Last update | Description |
 |  :---- | :---- | :---- | :---- |
 | [node-red-contrib-viseo-amazon](https://flows.nodered.org/node/node-red-contrib-viseo-amazon) | 0.2.0-alpha.1 | 2019-06-28 | [channel] Amazon Alexa channel node |
