@@ -13,7 +13,7 @@
 -  [[Monitoring | ]]
 -  [[MongoDB  | ]]
 
-## ✏️ Functionnal cookbook
+## ✏️ UX cookbook
 -  [[Channels | ]]
 -  [[NLP | ]]
 -  [[Flows ]]
