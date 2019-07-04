@@ -23,7 +23,7 @@ npm install -g pm2
 
 ## Install the VISEO Bot Maker
 
-<img src="https://github.com/NGRP/node-red-contrib-viseo/wiki/images/folder_view.png" alt="Folder view" align="right"/>
+<img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/installation-linux-0.png" alt="Folder view" align="right"/>
 
 The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
 
@@ -43,10 +43,10 @@ npm install
 
 The **framework** folder will contain : 
 
-* [[images/folder.png|Folder]] `conf` : configuration files for Node-RED and the framework
-* [[images/folder.png|Folder]] `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
-* [[images/file.png|File]] `start.sh` or `start.bat` is used to launch any bot when configured
-* [[images/file.png|File]] `package.json` contains all the targeted nodes
+* [[img/doc/folder.png|Folder]] `conf` : configuration files for Node-RED and the framework
+* [[img/doc/folder.png|Folder]] `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
+* [[img/doc/file.png|File]] `start.sh` or `start.bat` is used to launch any bot when configured
+* [[img/doc/file.png|File]] `package.json` contains all the targeted nodes
 * ...
 
 ***
@@ -54,7 +54,7 @@ The **framework** folder will contain :
 # Creating a project
 
 Your projects are located in your ```~/bots/projects``` folder.<br/>
-[[images/folder_view_projects.png|view projects]]
+[[img/doc/installation-linux-1.png|view projects]]
 
 There are two possible ways to install your project : either with the [[web interface|Getting-Started-0.1.0#From-the-UI ]], or directly by [[git|Getting-Started-0.1.0#Using-Git-manually ]].
 
@@ -66,7 +66,7 @@ Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login i
 
 Because you haven't created your project yet, the UI prompts you to do so.
 
-[[images/Node-RED-UI-noproject.png|No project]]
+[[img/doc/Node-RED-UI-noproject.png|No project]]
 
 ### Create whole new project
 
@@ -93,7 +93,7 @@ Follow the clone repository process and fill the information below:
 ## Using Git manually
 This option is only possible for a project versioned with git.
 
-You just need to put your source code in the [[images/folder.png|Folder]]projects folder.
+You just need to put your source code in the [[img/doc/folder.png|Folder]]projects folder.
 
 So go to this folder and clone your project
 ```bash
@@ -101,7 +101,7 @@ cd ~/bots/projects
 git clone ssh://gitsshurl
 ```
 
-If your project uses a credential secret key, you then need to specify it in the [[images/file.png|File]]~/bots/.config.json file. Search for the following lines:
+If your project uses a credential secret key, you then need to specify it in the [[img/doc/file.png|File]]~/bots/.config.json file. Search for the following lines:
 ```js
 {
    "projects": {
@@ -117,7 +117,7 @@ If your project uses a credential secret key, you then need to specify it in the
 Please note that the key "mybot" should be the same as your bot folder name.
 
 ## If migrating from an older version of the VISEO Bot Maker
-In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
+In your current bot project, edit the [[img/doc/file.png|file]]```data/package.json``` file and add the following lines:
 ```
 {
     ...
@@ -140,11 +140,11 @@ Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 
-We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[images/file.png|File]]`conf/config.js` file.
+We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[img/doc/file.png|File]]`conf/config.js` file.
 
 ## The project configuration
 
-Each project has a [[images/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
+Each project has a [[img/doc/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
 
 ### Content
 #### Authorized Users
@@ -169,7 +169,7 @@ The `server` object contains the following fields:
 
 ### Hash your passwords
 
-You **MUST** update [the password](http://nodered.org/docs/security) defined in [[images/file.png|File]]`conf/config.js`.
+You **MUST** update [the password](http://nodered.org/docs/security) defined in [[img/doc/file.png|File]]`conf/config.js`.
 
 First create a new password with the command lines:
 ```
@@ -254,7 +254,7 @@ cd ~/bots
 
 You will get the output:
 
-[[images/pm2-list.png|| process list]]
+[[img/doc/pm2-list.png|| process list]]
 
 The complete command line is:
 ```bash

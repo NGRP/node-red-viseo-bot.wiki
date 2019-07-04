@@ -30,7 +30,7 @@ If you plan to create a chatbot with Microsoft BotBuilder, we recommend to insta
 
 The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
 
-<img src="https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/migration-0.19/doc/installation-windows-0.gif?raw=true" alt="VISEO Bot Maker installation" align="right">
+<img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/installation-windows-0.gif?raw=true" alt="VISEO Bot Maker installation" align="right">
 
 1. Start creating a folder for the Framework named `VBM`
 2. Add a `bin` folder inside.
@@ -45,10 +45,10 @@ npm install
 
 The **framework** folder will contain : 
 
-* [[images/folder.png|Folder]] `conf` : configuration files for Node-RED and the framework
-* [[images/folder.png|Folder]] `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
-* [[images/file.png|File]] `start.sh` or `start.bat` is used to launch any bot when configured
-* [[images/file.png|File]] `package.json` contains all the targeted nodes
+* [[img/doc/folder.png|Folder]] `conf` : configuration files for Node-RED and the framework
+* [[img/doc/folder.png|Folder]] `node_modules` : all the installed nodes (`node-red-viseo-contrib` and packages)
+* [[img/doc/file.png|File]] `start.sh` or `start.bat` is used to launch any bot when configured
+* [[img/doc/file.png|File]] `package.json` contains all the targeted nodes
 * ...
 
 At the end of the 6th step, you should have your folders organized according to above tree structure.
@@ -70,7 +70,7 @@ Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login i
 
 Because you haven't created your project yet, the UI prompts you to do so.
 
-[[images/Node-RED-UI-noproject.png|No project]]
+[[img/doc/Node-RED-UI-noproject.png|No project]]
 
 ### Create whole new project
 
@@ -97,13 +97,13 @@ Follow the clone repository process and fill the information below:
 
 ## Solution B: Using Git manually
 This option is only possible for a project versioned with git. You just need to put your source code in the projects folder.
-In [[images/folder.png|Folder]]`VBM/projects`, clone your project and run:
+In [[img/doc/folder.png|Folder]]`VBM/projects`, clone your project and run:
 
 ```bash
 git clone ssh://gitsshurl
 ```
 
-If your project uses a credential secret key, you then need to specify it in the [[images/file.png|File]]`VBM/.config.json file`. Search for the following lines:
+If your project uses a credential secret key, you then need to specify it in the [[img/doc/file.png|File]]`VBM/.config.json file`. Search for the following lines:
 
 ```js
 {
@@ -122,7 +122,7 @@ Please note that the key "mybot" should be the same as your bot folder name.
 
 ## If migrating from an older version of the VISEO Bot Maker
 
-In your current bot project, edit the [[images/file.png|file]]```data/package.json``` file and add the following lines:
+In your current bot project, edit the [[img/doc/file.png|file]]```data/package.json``` file and add the following lines:
 ```
 {
     ...
@@ -144,11 +144,11 @@ Then you can follow the [[Clone from repository|Getting-Started-on-Windows-0.1.0
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 
-We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[images/file.png|File]]`conf/config.js` file.
+We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[img/doc/file.png|File]]`conf/config.js` file.
 
 ## The project configuration
 
-Each project has a [[images/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
+Each project has a [[img/doc/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
 
 ### Content
 #### Authorized Users
@@ -173,7 +173,7 @@ The `server` object contains the following fields:
 
 ### Hash your passwords
 
-You **MUST** update [the password](http://nodered.org/docs/security) defined in [[images/file.png|File]]`conf/config.js`.
+You **MUST** update [the password](http://nodered.org/docs/security) defined in [[img/doc/file.png|File]]`conf/config.js`.
 First, in `VBM/framework`, create a new password with the command lines:
 
 ```

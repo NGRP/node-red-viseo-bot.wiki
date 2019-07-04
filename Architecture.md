@@ -11,7 +11,7 @@
 
 The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top of [IBM Node-RED](https://nodered.org) to build conversation flows. Node-RED use nodes to communicate with 3rd Party APIs using standard protocoles: HTTPs, WSS, File System ...
 
-![Framework](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/archi/framework.jpg)
+![Framework](https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/archi/framework.jpg)
 
 # Hardware
 
@@ -36,7 +36,7 @@ A development environment like [Visual Studio Code](https://code.visualstudio.co
 
 Messages from chatbot client (like Messenger, GoogleHome, Alexa, Website, ...) are sent to Bot Proxy (like MSBotFramework, DialogFlow, Amazon) then redirected to the VISEO Bot Builder. Proxies handle communication with multiple channels.
 
-![Architecture](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/architecture_v2.jpg)
+![Architecture](https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/archi/architecture_v2.jpg)
 
 A single server with NGinx and Let's Encrypt can handle a chatbot on an HTTPs pipe. Otherwise a Failover can be setup to default on a backup server.
 
@@ -70,9 +70,9 @@ In a Nutshell, Node-RED is an HTTP server (ExpressJS) used to handle data from I
 
 Running Gatling with 500 users with an Azure Standard DS2 v2 (2 vcpus, 7 GB memory), on a Node-RED with a 5 questions Message flow will **handle 60req/s**
 
-![Gatling](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/doc/500users_10252017.jpg)
+![Gatling](https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/500users_10252017.jpg)
 
-![Keymetrics](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/doc/500users_memory_10252017.jpg)
+![Keymetrics](https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/500users_memory_10252017.jpg)
 
 - There is a 2000ms timeout (GoogleHome limitation)
 - The server do not crash
