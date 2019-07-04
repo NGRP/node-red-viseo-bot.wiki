@@ -1,9 +1,9 @@
 ***
 
-* [Install Nginx](SSL-and-Nginx#Install-Nginx)
-* [Install Certbot](SSL-and-Nginx#Install-Certbot)
-* [Configure Nginx](SSL-and-Nginx#Configure-Nginx)
-* [Issues](SSL-and-Nginx#Issues)
+* [Install Nginx](Security#Install-Nginx)
+* [Install Certbot](Security#Install-Certbot)
+* [Configure Nginx](Security#Configure-Nginx)
+* [Issues](Security#Issues)
 
 ***
 
