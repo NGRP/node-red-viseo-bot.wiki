@@ -1,7 +1,7 @@
 ***
 
-* [Versioning](Custom-nodes#Versioning)
-* [Environment based configuration](Custom-nodes#Environment-based-configuration)
+* [Versioning](Configuration#Versioning)
+* [Environment based configuration](Configuration#Environment-based-configuration)
 
 ***
 
