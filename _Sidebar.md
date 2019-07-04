@@ -11,7 +11,7 @@
 ## 🔧 [[Best practices | Best-Practices]]
 -  [[Configuration |  Configuration]]
 -  [[SSL & NGINX  |Security ]]
--  [[MongoDB  | Databses ]]
+-  [[Databases  | Databases ]]
 -  [[Custom nodes | Custom-nodes ]]
 -  [[Monitoring | Monitoring ]]
 
