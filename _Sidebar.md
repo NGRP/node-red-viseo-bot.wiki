@@ -16,7 +16,7 @@
 -  [[Custom nodes | Custom-nodes ]]
 -  [[Monitoring | Monitoring ]]
 
-## ✏️ UX cookbook
+## ✏️ [[UX cookbook | UX-cookbook]]
 -  [[Channels| Channels]]
 -  Building bots
 -  NLP
