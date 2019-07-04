@@ -2,6 +2,7 @@
 - [[IT Architecture | Architecture]]
 - [[Available packages | Packages]]
 - [[Nodes list | Nodes]]
+- [[Changelogs | Changelogs]]
 
 ## 🤘 [[Getting Started  | Getting-started]]
 - [[Linux OS | Linux-installation]]
