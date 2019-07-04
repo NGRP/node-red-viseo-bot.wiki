@@ -8,12 +8,12 @@
 - [[Windows OS | Windows-installation]]
 - Docker
 
-## 🔧 Technical cookbook
--  [[Configuration | VBM-Configuration]]
--  [[SSL & NGINX  | SSL-and-Nginx]]
--  [[MongoDB  | MongoDB]]
--  [[Custom nodes | Custom-nodes]]
--  [[Monitoring | Monitoring]]
+## 🔧 [[Best practices | Best-Practices]]
+-  [[Configuration |  Configuration]]
+-  [[SSL & NGINX  |Security ]]
+-  [[MongoDB  | Databses ]]
+-  [[Custom nodes | Custom-nodes ]]
+-  [[Monitoring | Monitoring ]]
 
 ## ✏️ UX cookbook
 -  [[Channels| Channels]]
