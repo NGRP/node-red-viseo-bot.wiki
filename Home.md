@@ -17,6 +17,16 @@ The [`node-red-contrib-bot`](https://github.com/NGRP/node-red-viseo-bot) reposit
 The [`node-red-contrib-viseo`](https://github.com/NGRP/node-red-contrib-viseo) repository contains a set of Node-RED nodes open-sourced by [VISEO](http://www.viseo.com/) to build smart applications and conversational assistants. As it is only containing `npm` packages, you will not need to clone it. 
 
 
+
+***
+
+Overview:
+
+- [[IT Architecture | Architecture]]
+- [[Available packages | Packages]]
+- [[Nodes list | Nodes]]
+- [[Changelogs | Changelogs]]
+
 ***
 
 You will find in this wiki:
