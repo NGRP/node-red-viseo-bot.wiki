@@ -11,7 +11,7 @@
 
 The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top of [IBM Node-RED](https://nodered.org) to build conversation flows. Node-RED use nodes to communicate with 3rd Party APIs using standard protocoles: HTTPs, WSS, File System ...
 
-![Framework](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/migration-0.19/doc/framework.jpg)
+![Framework](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/archi/framework.jpg)
 
 # Hardware
 
@@ -70,9 +70,9 @@ In a Nutshell, Node-RED is an HTTP server (ExpressJS) used to handle data from I
 
 Running Gatling with 500 users with an Azure Standard DS2 v2 (2 vcpus, 7 GB memory), on a Node-RED with a 5 questions Message flow will **handle 60req/s**
 
-![Gatling](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/500users_10252017.jpg)
+![Gatling](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/doc/500users_10252017.jpg)
 
-![Keymetrics](https://github.com/NGRP/node-red-contrib-viseo/raw/master/doc/500users_memory_10252017.jpg)
+![Keymetrics](https://raw.githubusercontent.com/NGRP/node-red-contrib-viseo/master/img/doc/500users_memory_10252017.jpg)
 
 - There is a 2000ms timeout (GoogleHome limitation)
 - The server do not crash
