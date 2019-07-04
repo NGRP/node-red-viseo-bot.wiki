@@ -10,7 +10,7 @@
 
 ## 🔧 [[Best practices | Best-Practices]]
 -  [[Configuration |  Configuration]]
--  [[SSL & NGINX  |Security ]]
+-  [[Security  |Security ]]
 -  [[Databases  | Databases ]]
 -  [[Custom nodes | Custom-nodes ]]
 -  [[Monitoring | Monitoring ]]
