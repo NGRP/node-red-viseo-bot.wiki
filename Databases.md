@@ -1,17 +1,17 @@
 ***
 
-* [Install-MongoDB](MongoDB#Install-MongoDB)
-* [Allow external connection](MongoDB#Allow-external-connection)
-* [Database users](MongoDB#Database-users)
-* [Collection indexes](MongoDB#Collection-indexes)
+* [Install-MongoDB](Databases#Install-MongoDB)
+* [Allow external connection](Databases#Allow-external-connection)
+* [Database users](Databases#Database-users)
+* [Collection indexes](Databases#Collection-indexes)
 
 ***
 
 The VISEO Bot Maker provides connection to NoSQL ([NeDB](https://github.com/louischatriot/nedb), [MongoDB](https://www.mongodb.com/), [CosmosDB](https://azure.microsoft.com/fr-fr/services/cosmos-db/)).
 
-If you choose MongoDB, we advise the following steps.
+# MongoDB
 
-# Install MongoDB
+## Install MongoDB
 
 The documentation to install Ubuntu is [here](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
 
@@ -28,7 +28,7 @@ net:
 ```
 **mongodb ip** is the IP of the MongoDB server, not the IP of the servers which use MongoDB. 
 
-# Database users
+## Database users
 
 In mongo shell, create your admin user as well as an applicative user with restricted access rights.
 
@@ -76,7 +76,7 @@ If your MongoDB is on a distant server, you can run your script as such:
 mongo [ip]:[port]/admin myscript.js
 ```
 
-# Enable security
+## Enable security
 Once you have created your users you should enable security. 
 
 It is highly recommended if you have allowed external connections.
@@ -87,7 +87,7 @@ security:
   authorization: enabled 
 ```
 
-# Collection indexes
+## Collection indexes
 
 To better your performances, create your [indexes](https://docs.mongodb.com/manual/indexes/)
 
