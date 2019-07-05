@@ -9,7 +9,7 @@
 - [[Windows OS | Windows-installation]]
 - Docker
 
-## 🔧 [[Best practices | Best-Practices]]
+## 🔧 [[Advanced usages || Advanced-usages]]
 -  [[Configuration |  Configuration]]
 -  [[Security  |Security ]]
 -  [[Databases  | Databases ]]
