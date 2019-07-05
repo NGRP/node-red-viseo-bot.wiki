@@ -4,12 +4,12 @@
 - [[Nodes list | Nodes]]
 - [[Changelogs | Changelogs]]
 
-## 🤘 [[Getting Started  | Getting-started]]
+## 🤘 [[Getting Started | Getting-started]]
 - [[Linux OS | Linux-installation]]
 - [[Windows OS | Windows-installation]]
 - Docker
 
-## 🔧 [[Advanced usages || Advanced-usages]]
+## 🔧 [[Advanced usages | Advanced-usages]]
 -  [[Configuration |  Configuration]]
 -  [[Security  |Security ]]
 -  [[Databases  | Databases ]]
