@@ -1,5 +1,5 @@
 ## 🔎 [[Overview | Home ]]
-- [[IT Architecture | Architecture]]
+- [[Architecture | Architecture]]
 - [[Available packages | Packages]]
 - [[Nodes list | Nodes]]
 - [[Changelogs | Changelogs]]
