@@ -1,10 +1,10 @@
 ***
 
-* [[Version 0.1.0|Changelogs#0.1.0]]
+* [[Version 1.0.0|Changelogs#1.0.0]]
 
 ***
 
-# Version 0.1.0
+# Version 1.0.0
 
 ## node-red-contrib-viseo-adobe
 ? 
