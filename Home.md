@@ -12,6 +12,8 @@
 **VISEO Bot Maker** is a framework built on top of Node-RED. This is also the full re-engineering V5 of the smart-home assistant [SARAH](http://sarah.encausse.net), architectured by [@jpencausse](https://twitter.com/jpencausse) in 2012.
 Different **bot channels** nodes act as adapters between the flow and text or voice channels, allowing your program to behave independently of the channel. 
 As Node-RED is a graphical programming tool, it makes easy for both developers and administrators to create complete conversationnal flows and to connect to multiple channels.
+
+Make sure you have a [VISEO Bot Maker key](https://key.bot.viseo.io/) before getting started. You will need it during the installation process.
 #
 
 The [`node-red-contrib-bot`](https://github.com/NGRP/node-red-viseo-bot) repository contains the [VISEO Bot Maker](https://bot.viseo.io) project. 
