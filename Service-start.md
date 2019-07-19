@@ -1,11 +1,11 @@
 ***
-* [[Starting a simple project| Service-start#Starting-a-simple-project]]
-* [[Install the VISEO Bot Maker| Service-start#PM2-projects-manager]]
+* Windows: [[Start a simple project| Service-start#Start-on-Windows]]
+* Linux: [[Start with PM2| Service-start#Start-on-Linux]]
 ***
 
-# Starting a simple project
+# Start on Windows
 
-In the `VBM` folder, open a terminal and run:
+In the `~/bots` folder, open a terminal and run:
 
 ```bash
 ./framework/start.bat -bot mybot -env dev MyBotApp
@@ -27,7 +27,7 @@ The expected arguments are:
 
 <br>
 
-# PM2 projects manager
+# Start on Linux
 
 In your root folder, launch the process:
 ```bash
