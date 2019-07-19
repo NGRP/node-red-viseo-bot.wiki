@@ -49,8 +49,3 @@ The **framework** folder will contain :
 * ...
 
 At the end of the 6th step, you should have your folders organized according to above tree structure.
-
-***
-
-# Creating a project
-
