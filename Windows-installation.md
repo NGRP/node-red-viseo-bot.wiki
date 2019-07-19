@@ -1,16 +1,12 @@
 ***
-* [[Installation| Windows-installation#Installation]]
-* [[Creating a project| Windows-installation#Creating-a-project]]
-* [[Configuration| Windows-installation#Configuration]]
-* [[Starting the service| Windows-installation#Starting-the-service]]
+* [[Requirements| Windows-installation#Requirements]]
+* [[Install the VISEO Bot Maker| Windows-installation#Install-the-VISEO-Bot-Maker]]
 ***
-
-# Installation
 
 The framework can be installed on Windows, but it has been designed for Unix Systems. For this reason, some functions may not be available as, for example, to connect to certain conversational platforms. 
 
 
-## Requirements
+# Requirements
 
 Make sure you have [7-zip](https://www.7-zip.org/) or equivalent installed.
 We recommend downloading the Windows Binary (.zip) of these programs:
@@ -25,8 +21,9 @@ If you plan to create a chatbot with Microsoft BotBuilder, we recommend to insta
 
 * **[bot emulator]** You can [follow these instructions](https://docs.microsoft.com/fr-fr/azure/bot-service/bot-service-debug-emulator?view=azure-bot-service-4.0).
 
+<br>
 
-## Install the VISEO Bot Maker
+# Install the VISEO Bot Maker
 
 The VISEO Bot Maker relies on a [set of Node-RED modules](https://github.com/NGRP/node-red-contrib-viseo) (this repo) already deployed on NPM and used by [a core project](https://github.com/NGRP/node-red-viseo-bot) and [a bot project](https://github.com/NGRP/viseo-bot-template). 
 
@@ -137,133 +134,3 @@ In your current bot project, edit the [[img/doc/file.png|file]]```data/package.j
 ``` 
 These lines will ensure that Node-RED will be able to find your flow files and credentials.
 Then you can follow the [[Clone from repository|Windows-installation#clone-from-existing-repository]] steps.
-
-
-***
-
-# Configuration
-
-In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
-
-We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[img/doc/file.png|File]]`conf/config.js` file.
-
-## The project configuration
-
-Each project has a [[img/doc/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
-
-### Content
-#### Authorized Users
-Among other things, this file defines the credentials that will grant you access to the bot editing interface.
-The `admin.users` array contains for each user object:
-```js
-{
-    username: "demo", 
-    password: "password hash", 
-    permissions: "*"
-}
-```
-#### Server configuration
-The `server` object contains the following fields: 
-```js
-{
-    host: "https://yourHostUrl", 
-    verbose: false,
-    key: "VISEObotMakerKey"
-}
-```
-
-### Hash your passwords
-
-You **MUST** update [the password](http://nodered.org/docs/security) defined in [[img/doc/file.png|File]]`conf/config.js`.
-First, in `VBM/framework`, create a new password with the command lines:
-
-```
-npm install bcryptjs
-node -e "console.log(require('bcryptjs').hashSync(process.argv[1], 8));" your-password-here
-```
-
-Copy the resulting hash.
-Then, edit the `VIM/bots/projects/mybot/conf/config.js`. Search for the following lines, change the username and paste the password:
-
-```
-
-"admin": {
-    users: [{
-        username: "demo",
-        password: "new password hash", 
-        permissions: "*"
-    }]
-}
-```
-
-### Get a VISEO Bot Maker Key
-
-Using the framework requires a valid key, which you can get for free [here](https://key.bot.viseo.io/). The aim for us is to be able to know which versions of the framework are installed, and which packages are most used in order to better prioritize our maintenance efforts.
-
-The usage of this key is not mandatory, you can run the service without having it but we would appreciate that you use it to help us improve our project.
-
-The key is actually used by our most relevant nodes only (servers/connectors, messages, NLP, computer vision, etc.).
-Data is collected when the `input` event is triggered. Each day, the following object is sent to our servers:
-
-```javascript
-{
-   "info": {
-       "start": /* timestamp: first collected data */,
-       "end":   /* timestamp: last collected data */,
-       "key":   /* VISEO Bot KEY */
-   },
-   "data": [{
-       "type":  /* node type */,
-       "start": /* timestamp: first collected data for this node type */,
-       "end":   /* timestamp: last collected data for this node type */,
-       "nodes": /* number of nodes for this type */,
-       "calls": /* number of calls */
-   }, ...]
-}
-```
-### Define each of your environments
-
-In the empty provided project, the configuration is set for the `config.dev` environment. You will need to define similar configurations for each environment you will need.
-
-In the same file, you can also change the `server.host` value to match your bot url, and the `server.verbose` boolean to log messages in the console (default is `true`, but you may want to disable it in production).
-
-```
-config.dev = {
-    "admin": { ... },
-    "server": { 
-        "host": "https://your.dev.bot/url/",
-        "verbose": true,
-        "key": "devKey"
-    }
-};
-config.prod = {
-    "admin": { ... },
-    "server": { 
-        "host": "https://your.prod/bot/url/",
-        "verbose": false,
-        "key": "prodKey"
-    }
-};
-```
-
-# Start the service
-
-In the `VBM` folder, open a terminal and run:
-
-```bash
-./framework/start.bat -bot mybot -env dev MyBotApp
-```
-
-The complete command line is:
-```bash
-./start.bat [ -port port ] [ -host http://host.url ] [ -bot botfoldername ] [ -env dev|quali|prod ] [ -log pathtologs ] [ -cred passphrase ] [ -ui nodereduiroute]
-```
-
-The expected arguments are:
-* **port**: the local port on which the service will run, default ```1880```
-* **host**: the server url to access your service, default in [[bot/conf/config.js|Windows-installation#Server configuration]]
-* **bot**: the name of your bot folder
-* **env**: your environment, will be used to select your credentials file
-* **log path**: location of pm2 logs
-* **node red route**: the route on which the UI will be available, default ```/```
-* **credential secret**: your secret for credential encryption (used when the Node-RED projects feature is disabled)
