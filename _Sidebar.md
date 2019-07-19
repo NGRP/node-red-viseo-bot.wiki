@@ -5,9 +5,11 @@
 - [[Changelogs | Changelogs]]
 
 ## 🤘 [[Getting Started | Getting-started]]
-- [[Linux OS | Linux-installation]]
-- [[Windows OS | Windows-installation]]
-- Docker
+- [[Installation - Linux OS| Linux-installation]]
+- [[Installation - Windows OS| Windows-installation]]
+- Installation - Docker
+- [[Creating-a project| Creating-a-project]]
+- [[Start the service| Start-the-service]]
 
 ## 🔧 [[Advanced usages | Advanced-usages]]
 -  [[Configuration |  Configuration]]
