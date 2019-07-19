@@ -1,9 +1,10 @@
 ***
-* [[Installation| Linux-installation#Installation]]
-* [[Creating a project| Linux-installation#Creating-a-project]]
-* [[Configuration| Linux-installation#Configuration]]
-* [[Starting the service| Linux-installation#Starting-the-service]]
+* [[Creating a project | Managing-projects#Creating-a-project]]
+* [[Configuration | Managing-projects#Configuration]]
+* [[Starting the service | Managing-projects#Starting-the-service]]
 ***
+
+# Creating a project
 
 Your projects are located in your ```~/bots/projects``` folder.<br/>
 [[img/doc/installation-linux-1.png|view projects]]
@@ -198,3 +199,4 @@ config.prod = {
     }
 };
 ```
+
