@@ -9,9 +9,17 @@
 
 # Main concept
 
-The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top of [IBM Node-RED](https://nodered.org) to build conversation flows. Node-RED use nodes to communicate with 3rd Party APIs using standard protocoles: HTTPs, WSS, File System ...
+The [VISEO Bot Maker](http://bot.viseo.io) is a NodeJS web server built on top of [IBM Node-RED](https://nodered.org) to build conversation flows. Node-RED use nodes to communicate with 3rd Party APIs using standard protocoles: HTTPs, WSS, File System...
 
 ![Framework](https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/archi/framework.jpg)
+
+## VISEO Bot Maker key
+
+Using the framework requires a valid key, which you can get for free [here](https://key.bot.viseo.io/). The aim for us is to be able to know which versions of the framework are installed, and which packages are most used in order to better prioritize our maintenance efforts.
+
+The usage of this key is not mandatory, you can run the service without having it but we would appreciate that you use it to help us improve our project.
+
+The key is actually used by our most relevant nodes only (servers/connectors, messages, NLP, computer vision, etc.). Data is collected when the input event is triggered. Each day, the following object is sent to our servers:
 
 # Hardware
 
