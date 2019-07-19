@@ -3,7 +3,9 @@
 * [[Install the VISEO Bot Maker| Linux-installation#Install-the VISEO-Bot-Maker]]
 ***
 
-## Requirements
+
+
+# Requirements
 
 * **[Node.js]** We recommend using [nvm](https://github.com/creationix/nvm) to get a proper Node.js installation, so that node is tied to your user privileges thus preventing any security issues resulting from the use of the root user (or sudo):
 ```bash
@@ -17,7 +19,9 @@ nvm install 8
 npm install -g pm2
 ```
 
-## Install the VISEO Bot Maker
+<br>
+
+# Install the VISEO Bot Maker
 
 <img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/installation-linux-0.png" alt="Folder view" align="right"/>
 
