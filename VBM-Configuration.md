@@ -1,6 +1,6 @@
 ***
-* [[The framework configuration| The-framework-configuration]]
-* [[The project configuration| The-project-configuration]]
+* [[The framework configuration| VBM-Configuration#The-framework-configuration]]
+* [[The project configuration| VBM-Configuration#The-project-configuration]]
 ***
 
 # The framework configuration
