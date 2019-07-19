@@ -9,7 +9,7 @@
 - [[Installation - Windows OS| Windows-installation]]
 - Installation - Docker
 - [[Project creation| Project-creation]]
-- [[Configuration| Configuration]]
+- [[Configuration| VBM-Configuration]]
 - [[Service start| Service-start]]
 
 ## 🔧 [[Advanced usages | Advanced-usages]]
