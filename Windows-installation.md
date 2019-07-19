@@ -58,8 +58,9 @@ At the end of the 6th step, you should have your folders organized according to 
 # Creating a project
 
 Your projects are located in your `VBM/projects` folder. There are two possible ways to install your project: 
-- either with the [[web interface|Getting-Started-on-Windows-0.1.0#Solution-A-From-the-UI ]], 
-- or directly by [[git|Getting-Started-on-Windows-0.1.0#Solution-B-using-git-manually ]].
+- Solution A: [[from the UI|Windows-installation#Solution-A-From-the-UI]]
+- Solution B: [[using git manually|Windows-installation#Solution-B-using-git-manually]]
+- Solution C: [[migrating from an older version of the VISEO Bot Maker|Windows-installation#Solution-C-migrating-from-an-older-version-of-the-VISEO-Bot-Maker]]
 
 
 ## Solution A: From the UI 
@@ -120,7 +121,7 @@ If your project uses a credential secret key, you then need to specify it in the
 
 Please note that the key "mybot" should be the same as your bot folder name.
 
-## If migrating from an older version of the VISEO Bot Maker
+## Solution C: If migrating from an older version of the VISEO Bot Maker
 
 In your current bot project, edit the [[img/doc/file.png|file]]```data/package.json``` file and add the following lines:
 ```
@@ -135,7 +136,7 @@ In your current bot project, edit the [[img/doc/file.png|file]]```data/package.j
 }
 ``` 
 These lines will ensure that Node-RED will be able to find your flow files and credentials.
-Then you can follow the [[Clone from repository|Getting-Started-on-Windows-0.1.0#Clone-from-existing-repository]] steps.
+Then you can follow the [[Clone from repository|Windows-installation#clone-from-existing-repository]] steps.
 
 
 ***
@@ -260,7 +261,7 @@ The complete command line is:
 
 The expected arguments are:
 * **port**: the local port on which the service will run, default ```1880```
-* **host**: the server url to access your service, default in [[bot/conf/config.js|Getting-Started-on-Windows-0.1.0#Server configuration]]
+* **host**: the server url to access your service, default in [[bot/conf/config.js|Windows-installation#Server configuration]]
 * **bot**: the name of your bot folder
 * **env**: your environment, will be used to select your credentials file
 * **log path**: location of pm2 logs
