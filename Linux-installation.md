@@ -56,9 +56,12 @@ The **framework** folder will contain :
 Your projects are located in your ```~/bots/projects``` folder.<br/>
 [[img/doc/installation-linux-1.png|view projects]]
 
-There are two possible ways to install your project : either with the [[web interface|Getting-Started-0.1.0#From-the-UI ]], or directly by [[git|Getting-Started-0.1.0#Using-Git-manually ]].
+- Solution A: [[from the UI|Linux-installatio#Solution-A-From-the-UI]]
+- Solution B: [[using git manually|Linux-installatio#Solution-B-using-git-manually]]
+- Solution C: [[migrating from an older version of the VISEO Bot Maker|Linux-installatio#Solution-C-migrating-from-an-older-version-of-the-VISEO-Bot-Maker]]
 
-## From the UI 
+
+## Solution A: From the UI 
 
 You need to [[start your service|Getting-Started-0.1.0#Start-the-service]] to access the UI.
 
@@ -90,7 +93,7 @@ Follow the clone repository process and fill the information below:
 * ```GIT repo url```: the project name will be filled automatically
 * ```credentials encryption key```
 
-## Using Git manually
+## Solution B: Using Git manually
 This option is only possible for a project versioned with git.
 
 You just need to put your source code in the [[img/doc/folder.png|Folder]]projects folder.
@@ -116,7 +119,7 @@ If your project uses a credential secret key, you then need to specify it in the
 ```
 Please note that the key "mybot" should be the same as your bot folder name.
 
-## If migrating from an older version of the VISEO Bot Maker
+## Solution C: If migrating from an older version of the VISEO Bot Maker
 In your current bot project, edit the [[img/doc/file.png|file]]```data/package.json``` file and add the following lines:
 ```
 {
@@ -131,7 +134,7 @@ In your current bot project, edit the [[img/doc/file.png|file]]```data/package.j
 ``` 
 These lines will ensure that Node-RED will be able to find your flow files and credentials.
 
-Then you can follow the [[Clone from repository|Getting-Started-0.1.0#Clone-from-existing-repository]] steps
+Then you can follow the [[clone from repository|Linux-installation#Clone-from-existing-repository]] steps
 
 
 ***
@@ -262,7 +265,7 @@ bash start.sh [ -p port ] [ --url http://url ] [ --docker ] --bot [ botfolderna
 ```
 The expected arguments are:
 * port: the local port on which the service will run, default ```1880```
-* url: the server url to access your service, default in [[bot/conf/config.js|Getting-Started-0.1.0#Server configuration]]
+* url: the server url to access your service, default in [[bot/conf/config.js|Linux-installation#Server configuration]]
 * docker: if the process is running inside a docker container, default ```false```
 * bot: the name of your bot folder
 * env: your environment, will be used to select your credentials file
