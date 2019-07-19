@@ -1,15 +1,22 @@
-# Configuration
+***
+* [[The framework configuration| The-framework-configuration]]
+* [[The project configuration| The-project-configuration]]
+***
+
+# The framework configuration
 
 In our framework, the file `framework/conf/node-red-config.js` is a copy of Node-RED's `settings.js` to manage custom configuration.
 
 We have modified it so that it would accept environmental variables and also so that it would load additional conf information in each project's [[img/doc/file.png|File]]`conf/config.js` file.
 
-## The project configuration
+<br>
+
+# The project configuration
 
 Each project has a [[img/doc/file.png|File]]`conf/config.js` file which contains environment-related configuration information. 
 
-### Content
-#### Authorized Users
+## Content
+### Authorized Users
 Among other things, this file defines the credentials that will grant you access to the bot editing interface.
 The `admin.users` array contains for each user object:
 ```js
@@ -19,7 +26,7 @@ The `admin.users` array contains for each user object:
     permissions: "*"
 }
 ```
-#### Server configuration
+### Server configuration
 The `server` object contains the following fields: 
 ```js
 {
@@ -29,7 +36,7 @@ The `server` object contains the following fields:
 }
 ```
 
-### Hash your passwords
+## Hash your passwords
 
 You **MUST** update [the password](http://nodered.org/docs/security) defined in [[img/doc/file.png|File]]`conf/config.js`.
 First, in `VBM/framework`, create a new password with the command lines:
@@ -53,7 +60,7 @@ Then, edit the `VIM/bots/projects/mybot/conf/config.js`. Search for the followin
 }
 ```
 
-### Get a VISEO Bot Maker Key
+## Get a VISEO Bot Maker Key
 
 Using the framework requires a valid key, which you can get for free [here](https://key.bot.viseo.io/). The aim for us is to be able to know which versions of the framework are installed, and which packages are most used in order to better prioritize our maintenance efforts.
 
@@ -78,7 +85,7 @@ Data is collected when the `input` event is triggered. Each day, the following o
    }, ...]
 }
 ```
-### Define each of your environments
+## Define each of your environments
 
 In the empty provided project, the configuration is set for the `config.dev` environment. You will need to define similar configurations for each environment you will need.
 
