@@ -1,9 +1,31 @@
 ***
-* [[Requirements| Service-startn#Starting-a-simple-project]]
+* [[Starting a simple project| Service-start#Starting-a-simple-project]]
 * [[Install the VISEO Bot Maker| Service-start#PM2-projects-manager]]
 ***
 
 # Starting a simple project
+
+In the `VBM` folder, open a terminal and run:
+
+```bash
+./framework/start.bat -bot mybot -env dev MyBotApp
+```
+
+The complete command line is:
+```bash
+./start.bat [ -port port ] [ -host http://host.url ] [ -bot botfoldername ] [ -env dev|quali|prod ] [ -log pathtologs ] [ -cred passphrase ] [ -ui nodereduiroute]
+```
+
+The expected arguments are:
+* **port**: the local port on which the service will run, default ```1880```
+* **host**: the server url to access your service, default in [[bot/conf/config.js|Windows-installation#Server configuration]]
+* **bot**: the name of your bot folder
+* **env**: your environment, will be used to select your credentials file
+* **log path**: location of pm2 logs
+* **node red route**: the route on which the UI will be available, default ```/```
+* **credential secret**: your secret for credential encryption (used when the Node-RED projects feature is disabled)
+
+<br>
 
 # PM2 projects manager
 
