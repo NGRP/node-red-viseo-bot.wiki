@@ -56,14 +56,14 @@ The **framework** folder will contain :
 Your projects are located in your ```~/bots/projects``` folder.<br/>
 [[img/doc/installation-linux-1.png|view projects]]
 
-- Solution A: [[from the UI|Linux-installatio#Solution-A-From-the-UI]]
-- Solution B: [[using git manually|Linux-installatio#Solution-B-using-git-manually]]
-- Solution C: [[migrating from an older version of the VISEO Bot Maker|Linux-installatio#Solution-C-migrating-from-an-older-version-of-the-VISEO-Bot-Maker]]
+- Solution A: [[from the UI|Linux-installation#Solution-A-From-the-UI]]
+- Solution B: [[using git manually|Linux-installation#Solution-B-using-git-manually]]
+- Solution C: [[migrating from an older version of the VISEO Bot Maker|Linux-installation#Solution-C-migrating-from-an-older-version-of-the-VISEO-Bot-Maker]]
 
 
 ## Solution A: From the UI 
 
-You need to [[start your service|Getting-Started-0.1.0#Start-the-service]] to access the UI.
+You need to [[start your service|Linux-installation#Start-the-service]] to access the UI.
 
 Go on ```http://localhost:1880``` and use ```demo```/```loremipsum``` as login information.
 
