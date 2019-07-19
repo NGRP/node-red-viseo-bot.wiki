@@ -8,8 +8,9 @@
 - [[Installation - Linux OS| Linux-installation]]
 - [[Installation - Windows OS| Windows-installation]]
 - Installation - Docker
-- [[Managing projects| Managing-projects]]
-- [[Start the service| Start-the-service]]
+- [[Project creation| Project-creation]]
+- [[Configuration| Configuration]]
+- [[Service start| Service-start]]
 
 ## 🔧 [[Advanced usages | Advanced-usages]]
 -  [[Configuration |  Configuration]]
