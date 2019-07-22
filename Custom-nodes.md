@@ -1,5 +1,5 @@
 ***
-* [Install new nodes](Install-new-nodes)
+* [Install new nodes](Custom-nodes#Install-new-nodes)
 * [Build your first node](Custom-nodes#Build-your-first-node)
 * [Naming and Scope](Custom-nodes#Naming-and-Scope)
 * [Getting Started](Custom-nodes#Getting-Started)
