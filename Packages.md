@@ -14,7 +14,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [bot-wrapper](https://flows.nodered.org/node/node-red-contrib-viseo-bot-wrapper) | ~0.1.0 | Unknown |  |
 | [botbuilder](https://flows.nodered.org/node/node-red-contrib-viseo-botbuilder) | ~0.9.0 | 2019-06-28 | A **bot server** node to connect to a [Microsoft Bot Builder](https://github.com/Microsoft/BotBuilder) application. |
 | [chatbase](https://flows.nodered.org/node/node-red-contrib-viseo-chatbase) | ~0.2.0 | 2019-07-01 | A node to send logs to Chatbase. |
-| [credentials](https://flows.nodered.org/node/node-red-contrib-viseo-credentials) | ~0.1.1 | 2019-06-24 | A Node-RED node to store and manipulate credentials in the flow. |
+| [credentials](https://flows.nodered.org/node/node-red-contrib-viseo-credentials) | ~0.1.0 | 2019-06-24 | A Node-RED node to store and manipulate credentials in the flow. |
 | [dialogflow](https://flows.nodered.org/node/node-red-contrib-viseo-dialogflow) | ~0.2.0 | 2019-06-28 | A **bot server** node to connect to [Dialogflow](https://dialogflow.com/) server (Google Assistant, Google Home), and a node to perform NLP (Natural Language Processing). |
 | [ethjs](https://flows.nodered.org/node/node-red-contrib-viseo-ethjs) | ~0.2.0 | 2019-06-24 | A Node-RED node to play with Ethereum Blockchain. |
 | [facebook](https://flows.nodered.org/node/node-red-contrib-viseo-facebook) | ~0.4.0 | 2019-06-28 | A **bot server** node to connect to a Facebook Messenger chatbot, with different tools like menu, handover, or logs... |
