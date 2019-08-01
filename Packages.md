@@ -10,7 +10,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [bear](https://flows.nodered.org/node/node-red-contrib-viseo-bear) | ~0.3.0 | 2019-06-24 | A Node-RED nodes to use [Bear2B API](https://bear2b.com/) API. |
 | [blink](https://flows.nodered.org/node/node-red-contrib-viseo-blink) | ~0.2.0 | 2019-06-24 | A Node-RED node wrapper of [BlinkForHome](https://blinkforhome.com/) security camera. |
 | [bot-message](https://flows.nodered.org/node/node-red-contrib-viseo-bot-message) | ~0.6.0 | 2019-06-28 | Sends messages to users (needs VISEO bot servers - connectors). |
-| [bot-socketio](https://flows.nodered.org/node/node-red-contrib-viseo-bot-socketio) | ~0.1.0 | 2019-06-27 | Uses [Socket.io](http://socket.io/) as a channel connector to build your own application. |
+| [bot-socketio](https://flows.nodered.org/node/node-red-contrib-viseo-bot-socketio) | ~0.2.0 | 2019-06-27 | Uses [Socket.io](http://socket.io/) as a channel connector to build your own application. |
 | [bot-wrapper](https://flows.nodered.org/node/node-red-contrib-viseo-bot-wrapper) | ~0.1.0 | Unknown |  |
 | [botbuilder](https://flows.nodered.org/node/node-red-contrib-viseo-botbuilder) | ~0.9.0 | 2019-06-28 | A **bot server** node to connect to a [Microsoft Bot Builder](https://github.com/Microsoft/BotBuilder) application. |
 | [chatbase](https://flows.nodered.org/node/node-red-contrib-viseo-chatbase) | ~0.2.0 | 2019-07-01 | A node to send logs to Chatbase. |
