@@ -30,7 +30,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [iadvize](https://flows.nodered.org/node/node-red-contrib-viseo-iadvize) | ~0.1.0 | 2019-06-28 | A **bot server** node to connect to an [iAdvize](https://www.iadvize.com) app. |
 | [inbenta](https://flows.nodered.org/node/node-red-contrib-viseo-inbenta) | ~0.1.0 | 2019-06-24 | Performs NLP/NLU with Inbenta API. |
 | [jimp](https://flows.nodered.org/node/node-red-contrib-viseo-jimp) | ~0.3.0 | 2019-06-28 | Manipulate image data using jimp library. |
-| [log](https://flows.nodered.org/node/node-red-contrib-viseo-log) | ~0.3.0 | 2019-06-24 | Log JSON objects with different protocols and tools. |
+| [log](https://flows.nodered.org/node/node-red-contrib-viseo-log) | ~0.4.0 | 2019-06-24 | Log JSON objects with different protocols and tools. |
 | [loop](https://flows.nodered.org/node/node-red-contrib-viseo-loop) | ~0.4.0 | 2019-06-24 | Performs loops through objects and arrays. |
 | [mongodb](https://flows.nodered.org/node/node-red-contrib-viseo-mongodb) | ~0.5.0 | 2019-06-28 | Configuration node to connect the NOSQL node to a MongoDB database. |
 | [ms-authentication](https://flows.nodered.org/node/node-red-contrib-viseo-ms-authentication) | ~0.0.2 | 2019-06-27 | Node-RED config nodes to perform authentication for Microsoft Azure Cognitive Services with a key. |
