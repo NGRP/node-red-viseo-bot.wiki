@@ -139,7 +139,11 @@
 
 ## node-red-contrib-viseo-log
 
-[0.2.0]
+[0.6.0]
+* Update application insights module to fix several issues (ex: microsoft/ApplicationInsights-node.js#182) 
+* add possibility to configure the application insights client 
+* share application insights configuration between nodes
+* fix issue when client undefined
 
 ## node-red-contrib-viseo-loop
 
@@ -273,6 +277,11 @@
 [0.2.0]
 * **bot-wechat**: [VISEO Bot KEY](#VISEO-Bot-KEY)
 
+## node-red-viseo-middleware
+
+[0.1.0]
+* reload page when auth needed during an ajax request
+
 ## node-red-viseo-helper
 
 [0.2.0]
@@ -285,6 +294,11 @@
 [0.1.0]
 * [Overrides project features of Node-RED](#viseo-bot-maker-customization)
 
+## node-red-contrib-viseo-jimp
+
+[0.3.2]
+* add read feature to let image manipulation in JS node
+* Jimp can output to an in memory buffer
 
 # Notes
 
