@@ -1,7 +1,7 @@
 ***
 
-* [[Version 1.0.1|Changelogs#1.0.1]]
-* [[Version 1.0.0|Changelogs#1.0.0]]
+* [[Version 1.0.1|Changelogs#version-101]]
+* [[Version 1.0.0|Changelogs#version-100]]
 
 ***
 
