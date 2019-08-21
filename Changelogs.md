@@ -1,8 +1,12 @@
 ***
 
+* [[Version 1.0.1|Changelogs#1.0.1]]
 * [[Version 1.0.0|Changelogs#1.0.0]]
 
 ***
+
+# Version 1.0.1
+Remove duplicate keys in configuration file : Fixes version of packages in catalog.
 
 # Version 1.0.0
 
