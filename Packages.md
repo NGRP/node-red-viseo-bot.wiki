@@ -27,7 +27,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [google-spreadsheet](https://flows.nodered.org/node/node-red-contrib-viseo-google-spreadsheet) | 0.4.0 | 2019-07-18 | Google Sheets node to get or set data from/to a Google Spreadsheet. |
 | [google-youtube](https://flows.nodered.org/node/node-red-contrib-viseo-google-youtube) | 0.2.0 | 2019-07-18 | Youtube node to search results and list videos of a playlist. |
 | [help](https://flows.nodered.org/node/node-red-contrib-viseo-help) | 0.2.0 | 2019-07-24 | Some nodes to help using Node-RED, such as diff, auth, HTML comments... |
-| [iadvize](https://flows.nodered.org/node/node-red-contrib-viseo-iadvize) | 0.1.0 | 2019-07-18 | [channel] iAdvize connector node. |
+| [iadvize](https://flows.nodered.org/node/node-red-contrib-viseo-iadvize) | 0.1.1 | 2019-07-18 | [channel] iAdvize connector node. |
 | [inbenta](https://flows.nodered.org/node/node-red-contrib-viseo-inbenta) | 0.1.0 | 2019-07-18 | Inbenta node to perform NLP/NLU. |
 | [jimp](https://flows.nodered.org/node/node-red-contrib-viseo-jimp) | 0.3.1 | 2019-08-09 | Jimp node to manipulate image data. |
 | [log](https://flows.nodered.org/node/node-red-contrib-viseo-log) | 0.6.0 | 2019-08-02 | Log JSON objects with different protocols and tools. |
