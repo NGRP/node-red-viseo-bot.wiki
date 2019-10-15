@@ -31,6 +31,7 @@ The `server` object contains the following fields:
 ```js
 {
     host: "https://yourHostUrl", 
+    path: "/someAdditionalPathIfNeeded",
     verbose: false,
     key: "VISEObotMakerKey"
 }
@@ -95,7 +96,8 @@ In the same file, you can also change the `server.host` value to match your bot 
 config.dev = {
     "admin": { ... },
     "server": { 
-        "host": "https://your.dev.bot/url/",
+        "host": "https://your.dev.host/",
+        "path": "/bot1",
         "verbose": true,
         "key": "devKey"
     }
@@ -103,7 +105,7 @@ config.dev = {
 config.prod = {
     "admin": { ... },
     "server": { 
-        "host": "https://your.prod/bot/url/",
+        "host": "https://your.prod.bot/",
         "verbose": false,
         "key": "prodKey"
     }
