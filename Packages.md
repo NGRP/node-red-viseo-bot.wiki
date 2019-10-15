@@ -5,7 +5,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 
 | Name | Version | Last update | Description |
 |  :---- | :---- | :---- | :---- |
-| [airtable](https://flows.nodered.org/node/node-red-contrib-viseo-airtable) | 0.1.1 | Unknown |  |
+| [airtable](https://flows.nodered.org/node/node-red-contrib-viseo-airtable) | 0.1.2 | Unknown |  |
 | [amazon](https://flows.nodered.org/node/node-red-contrib-viseo-amazon) | 0.2.0 | 2019-07-18 | [channel] Amazon Alexa channel node that connects to an Amazon Alexa skill. |
 | [aws](https://flows.nodered.org/node/node-red-contrib-viseo-aws) | 0.2.0 | 2019-07-18 | AWS Lex (NLP) and Rekognition (Face recognition) AI nodes. |
 | [bear](https://flows.nodered.org/node/node-red-contrib-viseo-bear) | 0.3.0 | 2019-07-18 | Bear2b image analysis node. |
