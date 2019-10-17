@@ -39,7 +39,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [ms-graph](https://flows.nodered.org/node/node-red-contrib-viseo-ms-graph) | 0.3.0 | 2019-07-18 | Microsoft Graph nodes: authentication and Excel. |
 | [ms-language](https://flows.nodered.org/node/node-red-contrib-viseo-ms-language) | 0.1.0 | 2019-07-18 | Microsoft Cognitive Services language nodes: LUIS, Text analytics and QnA maker. |
 | [ms-search](https://flows.nodered.org/node/node-red-contrib-viseo-ms-search) | 0.1.0 | 2019-07-18 | Microsoft Cognitive Services search nodes: Bing search and Spell Check. |
-| [ms-speech](https://flows.nodered.org/node/node-red-contrib-viseo-ms-speech) | 0.1.0 | 2019-07-18 | Microsoft Cognitive Services speech nodes: TTS and STT. |
+| [ms-speech](https://flows.nodered.org/node/node-red-contrib-viseo-ms-speech) | 0.2.0 | 2019-07-18 | Microsoft Cognitive Services speech nodes: TTS and STT. |
 | [ms-vision](https://flows.nodered.org/node/node-red-contrib-viseo-ms-vision) | 0.1.0 | 2019-07-24 | Microsoft Cognitive Services vision nodes: computer vision and faces. |
 | [mustache](https://flows.nodered.org/node/node-red-contrib-viseo-mustache) | 0.1.0 | 2019-07-18 | Node to perform Mustache on contents. |
 | [nedb](https://flows.nodered.org/node/node-red-contrib-viseo-nedb) | 0.4.0 | 2019-07-18 | Node to get/get data in an in memory database named [NeDB](https://github.com/louischatriot/nedb). |
