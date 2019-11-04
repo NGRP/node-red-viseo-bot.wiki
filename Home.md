@@ -35,8 +35,7 @@ Overview:
 
 You will find in this wiki:
 
-- [Getting Started](https://github.com/NGRP/node-red-contrib-viseo/wiki/Getting-started): all the installation guidelines
-- [Advanced Usages](https://github.com/NGRP/node-red-contrib-viseo/wiki/Advanced-Usages): advices about managing several projects on servers
-- [Building Bots](https://github.com/NGRP/node-red-contrib-viseo/wiki/Building-Bots): how to use nodes on Node-RED UI
-- [Cookbook](https://github.com/NGRP/node-red-contrib-viseo/wiki/Cookbook): some notes about bots and best practices
-- [FAQ](https://github.com/NGRP/node-red-contrib-viseo/wiki/FAQ): frequently ask questions
+- [Getting Started](Getting-started): all the installation guidelines
+- [Advanced Usages](Advanced-usages): advices about managing several projects on servers
+- [Cookbook](UX-cookbook): some notes about bots and best practices
+- [FAQ](FAQ): frequently ask questions
