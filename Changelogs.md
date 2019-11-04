@@ -1,17 +1,21 @@
 ***
 
+* [[Version 2.0.0|Changelogs#version-200]]
 * [[Version 1.0.1|Changelogs#version-101]]
 * [[Version 1.0.0|Changelogs#version-100]]
 
 ***
 
+# Version 2.0.0
+- Node v12
+- Node-Red 1
+- Botbuilder V4
+- Directline
+
 # Version 1.0.1
 Remove duplicate keys in configuration file : Fixes version of packages in catalog.
 
 # Version 1.0.0
-
-## node-red-contrib-viseo-adobe
-? 
 
 ## node-red-contrib-viseo-amazon 
 
@@ -25,11 +29,6 @@ Remove duplicate keys in configuration file : Fixes version of packages in catal
 * **node-aws-lex**: [Context values](#context-values)
 * **node-aws-lex**: [NLP formatted responses](#nlp-formatted-responses)
 * **node-aws-rekognition**: [VISEO Bot KEY](#VISEO-Bot-KEY) 
-
-## node-red-contrib-viseo-bear
-
-[0.2.0]
-* 
 
 ## node-red-contrib-viseo-blink
 
@@ -202,36 +201,6 @@ Remove duplicate keys in configuration file : Fixes version of packages in catal
 
 [0.2.0]
 * **node-salesforce-object**: [Context values](#context-values)
-
-## node-red-contrib-viseo-nosql
-
-[0.4.0]
-?
-
-## node-red-contrib-viseo-qrcode
-
-[0.2.0]
-?
-
-## node-red-contrib-viseo-random
-
-[0.3.0]
-?
-
-## node-red-contrib-viseo-recast
-
-[0.2.0]
-?
-
-## node-red-contrib-viseo-repeat
-
-[0.3.0]
-?
-
-## node-red-contrib-viseo-salesforce
-
-[0.2.0]
-?
 
 ## node-red-contrib-sarah
 
