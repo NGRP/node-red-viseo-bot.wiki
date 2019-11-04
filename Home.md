@@ -1,7 +1,6 @@
 <h1 align="center">
    <img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/header.png" alt="VISEO Bot Maker" width="100%">
   <a href="https://bot.viseo.io/"><img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/icon_web.png" alt="VISEO Bot Maker" width="120"></a>
-  <a href="https://github.com/NGRP/node-red-viseo-bot/wiki/Getting-started"><img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/icon_doc.png" alt="VISEO Bot Maker" width="120"></a>
   <a href="mailto:contact@viseo.io"><img src="https://raw.githubusercontent.com/wiki/NGRP/node-red-viseo-bot/img/doc/icon_mail.png" alt="VISEO Bot Maker" width="120"></a>
 </h1>
 
