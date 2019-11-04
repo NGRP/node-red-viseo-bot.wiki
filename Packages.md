@@ -27,7 +27,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [google-speech](https://flows.nodered.org/node/node-red-contrib-viseo-google-speech) | 0.4.0 | 2019-07-18 | Google Speech node to perform speech to text and text to speech. |
 | [google-spreadsheet](https://flows.nodered.org/node/node-red-contrib-viseo-google-spreadsheet) | 0.4.0 | 2019-07-18 | Google Sheets node to get or set data from/to a Google Spreadsheet. |
 | [google-youtube](https://flows.nodered.org/node/node-red-contrib-viseo-google-youtube) | 0.2.0 | 2019-07-18 | Youtube node to search results and list videos of a playlist. |
-| [help](https://flows.nodered.org/node/node-red-contrib-viseo-help) | 1.0.0 | 2019-07-24 | Some nodes to help using Node-RED, such as diff, auth, HTML comments... |
+| [help](https://flows.nodered.org/node/node-red-contrib-viseo-help) | 0.2.1 | 2019-10-22 | Some nodes to help using Node-RED, such as diff, auth, HTML comments... |
 | [iadvize](https://flows.nodered.org/node/node-red-contrib-viseo-iadvize) | 0.1.2 | 2019-07-18 | [channel] iAdvize connector node. |
 | [inbenta](https://flows.nodered.org/node/node-red-contrib-viseo-inbenta) | 0.1.0 | 2019-07-18 | Inbenta node to perform NLP/NLU. |
 | [jimp](https://flows.nodered.org/node/node-red-contrib-viseo-jimp) | 0.3.1 | 2019-08-09 | Jimp node to manipulate image data. |
