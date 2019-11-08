@@ -22,7 +22,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [facebook](https://flows.nodered.org/node/node-red-contrib-viseo-facebook) | 0.4.0 | 2019-07-18 | [channel] Facebook Messenger node connector, with different tools like menu, handover, or logs... |
 | [ffmpeg](https://flows.nodered.org/node/node-red-contrib-viseo-ffmpeg) | 0.3.0 | 2019-07-18 | FFMPEG media treatment command node. |
 | [file](https://flows.nodered.org/node/node-red-contrib-viseo-file) | 0.3.1 | 2019-07-18 | A set of nodes working on files to provide features that are not available in Node-RED Core. |
-| [file-operation](https://flows.nodered.org/node/node-red-contrib-viseo-file-operation) | ~1.0.2 | 2019-11-08 |  |
+| [file-operation](https://flows.nodered.org/node/node-red-contrib-viseo-file-operation) | ~1.0.4 | 2019-11-08 |  |
 | [google-actions](https://flows.nodered.org/node/node-red-contrib-viseo-google-actions) | 0.1.0 | 2019-07-18 | Google Actions node, to send actions to Google such as conversations. |
 | [google-authentication](https://flows.nodered.org/node/node-red-contrib-viseo-google-authentication) | 0.1.1 | 2019-10-18 | Google authentication node to perform authentication with a key or a service account. |
 | [google-maps](https://flows.nodered.org/node/node-red-contrib-viseo-google-maps) | 0.2.0 | 2019-07-18 | Google Maps node, to get information on places. |
