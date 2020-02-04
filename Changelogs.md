@@ -4,7 +4,12 @@
 * [[Version 1.0.1|Changelogs#version-101]]
 * [[Version 1.0.0|Changelogs#version-100]]
 
+
+
 ***
+# Version 2.0.2
+- node-red-contrib-viseo-bot-message [0.7.0] : add images in adaptive cards
+
 
 # Version 2.0.0
 - Node v12
