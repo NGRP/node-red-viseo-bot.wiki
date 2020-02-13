@@ -10,7 +10,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [aws](https://flows.nodered.org/node/node-red-contrib-viseo-aws) | 0.2.0 | 2019-07-18 | AWS Lex (NLP) and Rekognition (Face recognition) AI nodes. |
 | [bear](https://flows.nodered.org/node/node-red-contrib-viseo-bear) | 0.3.0 | 2019-07-18 | Bear2b image analysis node. |
 | [blink](https://flows.nodered.org/node/node-red-contrib-viseo-blink) | 0.2.0 | 2019-07-18 | Blink cameras APIS node. |
-| [bot-message](https://flows.nodered.org/node/node-red-contrib-viseo-bot-message) | 0.7.0 | 2020-02-04 | Sends messages to users (needs VISEO bot servers - channel connectors). |
+| [bot-message](https://flows.nodered.org/node/node-red-contrib-viseo-bot-message) | 0.7.1 | 2020-02-13 | Sends messages to users (needs VISEO bot servers - channel connectors). |
 | [bot-socketio](https://flows.nodered.org/node/node-red-contrib-viseo-bot-socketio) | 0.2.2 | 2019-08-01 | [channel] Web channel connector that uses Socket.io to build your own application. |
 | [bot-wrapper](https://flows.nodered.org/node/node-red-contrib-viseo-bot-wrapper) | 0.1.0 | 2019-07-18 | [channel] Bot wrapper to test and simulates channels. |
 | [botbuilder](https://flows.nodered.org/node/node-red-contrib-viseo-botbuilder) | 1.0.0 | 2019-11-04 | A **bot server** node to connect to a [Microsoft Bot Builder](https://github.com/Microsoft/BotBuilder) application. |
@@ -29,7 +29,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [google-speech](https://flows.nodered.org/node/node-red-contrib-viseo-google-speech) | 0.4.0 | 2019-07-18 | Google Speech node to perform speech to text and text to speech. |
 | [google-spreadsheet](https://flows.nodered.org/node/node-red-contrib-viseo-google-spreadsheet) | ~0.5.0 | 2019-10-24 | Google Sheets node to get or set data from/to a Google Spreadsheet. |
 | [google-youtube](https://flows.nodered.org/node/node-red-contrib-viseo-google-youtube) | 0.2.1 | 2019-10-18 | Youtube node to search results and list videos of a playlist. |
-| [help](https://flows.nodered.org/node/node-red-contrib-viseo-help) | ~1.0.1 | 2019-10-22 | Some nodes to help using Node-RED, such as diff, auth, HTML comments... |
+| [help](https://flows.nodered.org/node/node-red-contrib-viseo-help) | 2.0.0 | 2020-02-13 | Some nodes to help using Node-RED, such as diff, auth, HTML comments... |
 | [iadvize](https://flows.nodered.org/node/node-red-contrib-viseo-iadvize) | 0.1.2 | 2019-07-18 | [channel] iAdvize connector node. |
 | [inbenta](https://flows.nodered.org/node/node-red-contrib-viseo-inbenta) | 0.1.0 | 2019-07-18 | Inbenta node to perform NLP/NLU. |
 | [jimp](https://flows.nodered.org/node/node-red-contrib-viseo-jimp) | 0.3.1 | 2019-08-09 | Jimp node to manipulate image data. |
