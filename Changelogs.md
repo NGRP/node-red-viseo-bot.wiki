@@ -1,5 +1,6 @@
 ***
-
+* [[Version 2.0.3|Changelogs#version-203]]
+* [[Version 2.0.2|Changelogs#version-202]]
 * [[Version 2.0.0|Changelogs#version-200]]
 * [[Version 1.0.1|Changelogs#version-101]]
 * [[Version 1.0.0|Changelogs#version-100]]
@@ -7,6 +8,10 @@
 
 
 ***
+# Version 2.0.3
+- node-red-contrib-viseo-bot-message [0.7.1] : fix attachment cannot be changed ([[PR #151 | https://github.com/NGRP/node-red-contrib-viseo/pull/151]])
+- node-red-contrib-viseo-help [2.0.0]: compatibility fix with Node-Red 1
+
 # Version 2.0.2
 - node-red-contrib-viseo-bot-message [0.7.0] : add images in adaptive cards
 
