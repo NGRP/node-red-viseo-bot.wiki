@@ -8,6 +8,11 @@
 
 
 ***
+# Version 2.1.0
+- node-red-contrib-viseo-bot-message [0.8.0] : compatibility with Google Reservation API
+- node-red-contrib-viseo-dialogflow [1.0.0] : compatibility with Google Reservation API
+- node-red-contrib-viseo-google-actions [0.2.0] : add order update API
+
 # Version 2.0.3
 - node-red-contrib-viseo-bot-message [0.7.1] : fix attachment cannot be changed ([[PR #151 | https://github.com/NGRP/node-red-contrib-viseo/pull/151]])
 - node-red-contrib-viseo-help [2.0.0]: compatibility fix with Node-Red 1
