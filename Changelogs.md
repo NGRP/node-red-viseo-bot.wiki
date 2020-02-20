@@ -8,9 +8,13 @@
 
 
 ***
+# Version 2.1.1
+- node-red-contrib-viseo-bot-message [0.8.1] : Add text button marker prefix for Adaptive cards ([[PR #152 | https://github.com/NGRP/node-red-contrib-viseo/pull/152]])
+
 # Version 2.1.0
 - node-red-contrib-viseo-bot-message [0.8.0] : compatibility with Google Reservation API
-- node-red-contrib-viseo-dialogflow [1.0.1] : compatibility with Google Reservation API
+- node-red-contrib-viseo-dialogflow [1.0.0] : compatibility with Google Reservation API
+- node-red-contrib-viseo-dialogflow [1.0.1] : fixes with Node-red 1.0
 - node-red-contrib-viseo-google-actions [0.2.0] : add order update API
 
 # Version 2.0.3
