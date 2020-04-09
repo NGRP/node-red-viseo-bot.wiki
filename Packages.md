@@ -19,7 +19,7 @@ You can find a potentially non-exhaustive list of the available nodes [[here|Nod
 | [dialogflow](https://flows.nodered.org/node/node-red-contrib-viseo-dialogflow) | 1.0.1 | 2020-02-13 | [channel] Google Dialogflow server (Google Assistant, Google Home) and NLP. |
 | [directline](https://flows.nodered.org/node/node-red-contrib-viseo-directline) | 0.0.1 | 2019-11-04 | A **bot server** node to connect to [Dialogflow](https://dialogflow.com/) server (Google Assistant, Google Home), and a node to perform NLP (Natural Language Processing). |
 | [ethjs](https://flows.nodered.org/node/node-red-contrib-viseo-ethjs) | 0.2.0 | 2019-07-18 | EthJS account and transaction nodes. |
-| [facebook](https://flows.nodered.org/node/node-red-contrib-viseo-facebook) | 0.4.0 | 2019-07-18 | [channel] Facebook Messenger node connector, with different tools like menu, handover, or logs... |
+| [facebook](https://flows.nodered.org/node/node-red-contrib-viseo-facebook) | 0.5.0 | 2019-07-18 | [channel] Facebook Messenger node connector, with different tools like menu, handover, or logs... |
 | [ffmpeg](https://flows.nodered.org/node/node-red-contrib-viseo-ffmpeg) | 0.3.0 | 2019-07-18 | FFMPEG media treatment command node. |
 | [file](https://flows.nodered.org/node/node-red-contrib-viseo-file) | 0.3.1 | 2019-07-18 | A set of nodes working on files to provide features that are not available in Node-RED Core. |
 | [file-operation](https://flows.nodered.org/node/node-red-contrib-viseo-file-operation) | ~1.0.4 | 2019-11-08 |  |
