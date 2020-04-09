@@ -8,6 +8,9 @@
 
 
 ***
+# Version 2.2.0
+- node-red-contrib-viseo-facebook [0.5.0] : Upgrade to Facebook Graph API v6.0
+
 # Version 2.1.1
 - node-red-contrib-viseo-bot-message [0.8.1] : Add text button marker prefix for Adaptive cards ([[PR #152 | https://github.com/NGRP/node-red-contrib-viseo/pull/152]])
 
