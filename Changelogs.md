@@ -8,6 +8,11 @@
 
 
 ***
+
+# Version 2.3.0
+- node-red-contrib-viseo-bot-message [0.9.0] : Add sizing of attachments in Adaptive cards
+
+
 # Version 2.2.0
 - node-red-contrib-viseo-facebook [0.5.0] : Upgrade to Facebook Graph API v6.0
 
